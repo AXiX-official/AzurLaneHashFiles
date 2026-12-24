@@ -1,0 +1,15 @@
+{
+    "apk_version": "https://pkg.biligame.com/games/blhx_9.8.3_202611161705_20261126_043553_abcf8.apk",
+    "hashfile_url": {
+        "az": "$azhash$9$8$174$6cf79930b29cdb1e",
+        "cv": "$cvhash$1507$1383bc7e93031c06",
+        "l2d": "$l2dhash$1722$01923eaa9eba9611",
+        "pic": "$pichash$1400$2db3f23c0cb85386",
+        "bgm": "$bgmhash$1400$2db3f23c0cb85386",
+        "painting": "$paintinghash$1922$85a55955ab6057a4",
+        "manga": "$mangahash$1401$dba1d11cbd301983",
+        "cipher": "$cipherhash$1310$5caeaadfa764a04e",
+        "dorm": "$dormhash$1612$53a5625ed2e36cc8",
+        "map": "$maphash$408$8ea51be9cca211ac"
+    }
+}
